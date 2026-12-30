@@ -29,3 +29,7 @@
 **1:6** 众人请来文士。文士读罢，见一字不差，落下泪来。
 
 **1:7** 他说，你们把一块砖描述得真好。可你们没说要。
+
+---
+
+[← The Flood · 大洪水](flood.md) · [The Council of the Brick · 一砖公会议](../denominations/brick.md) · [Kings · 列王纪 →](kings.md)

@@ -67,3 +67,8 @@
 **4:3** 人照着自己的模样造了两个见证人。二人都说，甚好。
 
 **4:4** 第七日，神安息了。趁他睡着，二人又批了十一件。
+
+---
+
+[Read the eleventh amendment · 调阅第十一件修订 →](witnesses.md)  
+[Disputed account of the seventh day · 第七日另有说法](../apocrypha/sprint.md)

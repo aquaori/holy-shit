@@ -29,3 +29,39 @@
 
 **1:10** The last shall be first, for the queue was a stack.  
 在后的将要在前，因为他们把队列写成了栈。
+
+## II · Wisdom of the Maintainers / 守夜人的智慧
+
+**2:1** The prudent man names his branch `final` in private.  
+谨慎的人只在本地把分支叫作 `final`。
+
+**2:2** When a stranger offers to rewrite thy house in stone, ask where thou shalt sleep tonight.  
+有人愿拿石头重砌你的房子，先问他今晚你睡哪儿。
+
+**2:3** The shortest book in the temple is *Things We Have Removed from the Roadmap Because They Are Done*.  
+殿中最薄的一册书，名叫《因已完成而移出路线图的事项》。
+
+**2:4** A man with two watches never knows the time. A man with two dashboards knows which one to show the king.  
+有两块表的人不知道几点。有两套监控的人知道该给王看哪套。
+
+**2:5** The fool builds his house upon the sand. The wise man rents him the sand by the hour.  
+愚人把屋盖在沙上。智者把沙按小时租给他。
+
+**2:6** Thou shalt not bear false witness against thy neighbour. He still has the logs.  
+不可作假见证陷害邻舍。他那边的日志还没过期。
+
+**2:7** A son asked his father for bread. His father gave him a link to the request form, which the son had written.  
+儿子求饼，父亲发来一张领饼申请表。表是儿子设计的。
+
+**2:8** It is easier for a camel to pass through the eye of a needle than for a temporary flag to pass out of Production.  
+骆驼穿过针眼，比临时开关退出生产环境还容易。
+
+**2:9** When the prophet says “in two weeks,” ask him in which sprint the two weeks begin.  
+先知说再过两周，你要问清这两周排在了哪一期。
+
+**2:10** A man may be born again, but he must use a different email address.  
+人可以重生，只是得换个邮箱。
+
+---
+
+[Read the depositions · 查阅供词](../confessions/book.md) · [Holy SHIT](../README.md) · [中文圣典](../README.zh-CN.md)

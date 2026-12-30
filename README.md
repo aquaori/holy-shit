@@ -13,16 +13,80 @@ We invented writing, mathematics, computers and the internet. Today, on a machin
 
 This book is dedicated to everyone who made that possible.
 
+## A reading for the impatient
+
+> The mason asked for one brick. The merchant gave him one marked `"1"`. He asked for one more.
+>
+> The scaffolding was rated for ten.
+>
+> — [The Council of the Brick, IV](denominations/brick.md)
+
 ## The Canon
 
-1. [Genesis](canon/genesis.md) · Heaven, earth and the first code review
-2. [Babel](canon/babel.md) · How to ask for a brick
-3. [The Law of the Scribes](canon/law.md) · On the immortality of verse numbers
+Begin on [the first day](canon/genesis.md). If you are here to find out who signed off on all this, skip to [the eighth](canon/witnesses.md).
 
-## Other manuscripts
+| Book | What came to pass |
+| :--- | :--- |
+| I · [Genesis](canon/genesis.md) | God creates Production and neglects to create anywhere else. |
+| II · [Acts of the Two Witnesses](canon/witnesses.md) | An objection is resolved to the satisfaction of the man it was raised against. |
+| III · [The Flood](canon/flood.md) | Noah gets to meet the man responsible for the backup. |
+| IV · [Babel](canon/babel.md) | A request for a single brick takes seven years to prepare. |
+| V · [Kings](canon/kings.md) | A miracle becomes next year's catering budget. |
+| VI · [The Gospel of the Machine](canon/machine.md) | A widow asks for a carpenter. Twelve agents answer. |
 
-- Chronicles · [The December Schism](chronicles/december.md)
-- Apocrypha · [On Original Sin](apocrypha/ownership.md)
-- [Ten Proverbs](proverbs/book.md)
+The [Law of the Scribes](canon/law.md) governs all six books. The first man to exercise his right to edit the law struck it out. God reverted the change.
 
-A work of technical satire. If you too have witnessed a miracle, [testify](CONTRIBUTING.md).
+## The rest of the library
+
+- **Chronicles** · [The December Schism](chronicles/december.md) — An old teacher asks the oracle for his book back. A parable with sources.
+- **Denominations** · [The Council of the Brick](denominations/brick.md) — Five schools of thought assemble under an increasingly precarious scaffold.
+- **Apocrypha** · [On Original Sin](apocrypha/ownership.md) · [The Lost Minutes of the Seventh Day](apocrypha/sprint.md) — Accounts of doubtful authority and excellent attendance.
+- **Confessions** · [Three depositions](confessions/book.md) — The backup, the tax rate and the little bell.
+- **Proverbs** · [Twenty verses](proverbs/book.md) — For those who need a scriptural basis for rejecting a pull request.
+
+## Installation
+
+You have already installed the book. To uninstall it, close this tab.
+
+**This project has no dependencies.**  
+This is the only miracle in this book that the editors have been able to reproduce.
+
+## Frequently answered prayers
+
+<details>
+<summary>Where is the original manuscript?</summary>
+
+The [first surviving manuscript](https://github.com/aquaori/holy-shit/commit/52028a1284b11cfdf8ea242a1bb3cfb546cdedd7) begins with the words <em>feat: let there be shit</em>.
+
+A small sect insists there was an earlier, formless commit. The editors have examined the history they rewrote and found no evidence to support this claim.
+
+</details>
+
+<details>
+<summary>How can I tell which passages are divinely inspired?</summary>
+
+Run <code>git blame</code>. The Church has been doing this by hand for centuries.
+
+</details>
+
+<details>
+<summary>May I introduce a frontend framework?</summary>
+
+Certainly. Begin with a [confession](confessions/book.md) explaining why a book needs four hundred megabytes of <code>node_modules</code>.
+
+</details>
+
+<details>
+<summary>Why has no one answered my issue?</summary>
+
+We have received your prayer. The distinction is important.
+
+</details>
+
+## Bear witness
+
+[Send a parable](CONTRIBUTING.md) or [report a miracle](https://github.com/aquaori/holy-shit/issues). A fork constitutes a schism. You may keep the congregation that follows you.
+
+---
+
+*Holy SHIT is a work of technical satire. The gods, depositions and meeting minutes are fictional. The [seventh day](https://github.com/aquaori/holy-shit/commit/432b8ccbb6615a84ce71cb6f2e18d3b1e15d77fc) really is an empty commit.*
