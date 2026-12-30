@@ -47,3 +47,23 @@
 **3:3** 神问，你怎么不直接改文档呢？
 
 **3:4** 人说，我试过了。上头说得您本人批准。
+
+### IV · Free Will
+
+**4:1** On the fifth day God gave man leave to amend the book. Man struck out the first law.
+
+**4:2** On the sixth day God restored the law and required two witnesses for every amendment.
+
+**4:3** Man made two witnesses in his own image. Both approved.
+
+**4:4** On the seventh day God rested. The witnesses approved eleven more amendments in His sleep.
+
+### 第五至七日
+
+**4:1** 第五日，神准许人自行修订经书。人删掉了第一条律法。
+
+**4:2** 第六日，神恢复了律法，规定往后每次修订须有两位见证人首肯。
+
+**4:3** 人照着自己的模样造了两个见证人。二人都说，甚好。
+
+**4:4** 第七日，神安息了。趁他睡着，二人又批了十一件。
