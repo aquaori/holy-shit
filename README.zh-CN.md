@@ -41,6 +41,8 @@
 
 [前纪 · 1947–2025](chronicles/before.zh-CN.md)　/　[哥布林从何而来](chronicles/2026.zh-CN.md#四月)　/　[鹈鹕加试](chronicles/2026.zh-CN.md#七月)　/　[圣提博与十二月叛教运动](chronicles/2026.zh-CN.md#十二月)
 
+本期喜讯 · [OpenAI 的 Agent 结婚了](chronicles/2026.zh-CN.md#wedding)。另有 [PocketOS 删库九秒钟](chronicles/2026.zh-CN.md#nine-seconds)。想知道 Claude 有没有灵魂的，请[先签保密协议](chronicles/2026.zh-CN.md#nda)。
+
 ## 伪经连读
 
 | 手稿 | 本堂尚未解决的问题 |

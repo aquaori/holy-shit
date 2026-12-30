@@ -39,6 +39,8 @@ This book is dedicated to everyone who made that possible.
 
 [Earlier history · 1947–2025](chronicles/before.md) · [The goblin inquiry](chronicles/2026.md#april) · [The pelican returns](chronicles/2026.md#july) · [Saint Tibo and the December schism](chronicles/2026.md#december)
 
+Wedding notices · [The OpenAI agents got married](chronicles/2026.md#wedding). Elsewhere, [nine seconds in production](chronicles/2026.md#nine-seconds) and [a question for God under NDA](chronicles/2026.md#nda).
+
 ## Four disputed manuscripts
 
 | Manuscript | Outstanding questions |

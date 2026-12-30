@@ -78,6 +78,18 @@ A clever opening move. I’d always assumed the main obstacle to rewriting every
 
 Now the first thing many of them will do to switch back is ask the Rust implementation for permission.
 
+### 2025:3 · Conservation of work
+
+Researchers at BetterUp and Stanford studied workslop. That’s when a colleague sends you something so polished and so devoid of useful information that you end up doing the work yourself.
+
+Yesterday a colleague sent me six pages of AI-generated requirements. I have AI too. I asked it for a one-sentence summary.
+
+“Clarify with the requester what they actually want built.”
+
+I asked my colleague. He pasted my question back into his chat.
+
+We sit next to each other. Two AIs are using us to ask each other what we want.
+
 ---
 
 [Sources](sources.md) · [Read the annals of 2026 →](2026.md)
