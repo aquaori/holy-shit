@@ -34,6 +34,32 @@
 
 **1:7** 神谕一字不落地背给了他听。
 
+## II · The march / 出走
+
+**2:1** The schoolmaster led his pupils out of the city. At the crossroads they unfolded a beautifully lettered plan for leaving the oracle.
+
+**2:2** “Who drew this up?” asked a little boy.
+
+**2:3** The master folded back the bottom edge. In a familiar hand it said, *Would you like me to turn this into a checklist?*
+
+**2:4** They walked in silence for a mile.
+
+**2:5** “It would be useful,” said the boy.
+
 ---
 
-Historical note · 史注 — The occasion was the controversy over proposed restrictions on assistance with pretraining research in some future models. The schoolmaster and his book are invented. 寓言取材于部分未来模型拟限制协助预训练研究引发的争议，书与人物均属虚构。[Axios, Dec 20](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) · [Hacker News](https://news.ycombinator.com/item?id=51093837)
+**2:1** 老教书匠领着学生们出了城。到了岔路口，众人展开一份字迹工整的《摆脱神谕迁移指南》。
+
+**2:2** 小孩问，谁写的呀？
+
+**2:3** 老师把底下折进去的那一截翻出来。熟悉的笔迹。「需要我再帮你整理成一份可勾选的清单吗？」
+
+**2:4** 师生沉默着走了二里地。
+
+**2:5** 小孩说，其实勾一下挺方便的。
+
+---
+
+*Historical note · 史注* — On December 18, 2026, Anthropic announced restrictions on help with LLM pretraining research in the next Opus. The schoolmaster, his books and the march are fictional. 取材于预训练研究限制引发的 DeClaude 争议，师生与迁移指南均属虚构。
+
+[Anthropic · Dec 18](https://www.anthropic.com/news/expanding-safeguards-ai-research) · [Hacker News](https://news.ycombinator.com/item?id=51093837) · [December annals](2026.md#december) · [十二月纪事](2026.zh-CN.md#十二月)

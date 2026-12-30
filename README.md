@@ -21,6 +21,25 @@ This book is dedicated to everyone who made that possible.
 >
 > — [The Council of the Brick, IV](denominations/brick.md)
 
+## Year-end edition · [The Annals of 2026](chronicles/2026.md)
+
+> On the first day the court painter was ordered to remove the king from the portrait. Eleven days later he received a second commission. It was the first time anyone had paid him for keeping the original layer.
+>
+> — [November · The succession](chronicles/2026.md#november)
+
+[Earlier history · 1947–2025](chronicles/before.md) · [The goblin inquiry](chronicles/2026.md#april) · [The pelican returns](chronicles/2026.md#july) · [Saint Tibo and the December schism](chronicles/2026.md#december)
+
+## Four disputed manuscripts
+
+| Manuscript | Outstanding questions |
+| --- | --- |
+| [The Port of the Almighty](apocrypha/port.md) | God runs on Rust now. Can we turn off the old machine in the bell tower? |
+| [Rain on Demand](apocrypha/rain.md) | Can microservices, a queue, distributed consensus and big data deliver one dry afternoon? |
+| [The Municipal Works](apocrypha/works.md) | Why does a marriage on the blockchain incur mooring fees? Can a bridge be agile? |
+| [The Oracle Manual](apocrypha/oracle.md) | Four agents share ten coins. Includes purple gradients, the beige reformation and safety advice. |
+
+[How to Become a Prophet](CONTRIBUTING.md) · No work experience required. Incident experience essential.
+
 ## The Canon
 
 Begin on [the first day](canon/genesis.md). If you are here to find out who signed off on all this, skip to [the eighth](canon/witnesses.md).

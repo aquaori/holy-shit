@@ -21,6 +21,25 @@
 >
 > ——[《一砖公会议》第四席](denominations/brick.md)
 
+## 年末特刊 · [二〇二六年编年史](chronicles/2026.zh-CN.md)
+
+> 宫廷画师奉命把国王从画像里抹去。十一天后，他又接到一单。画师生平头一回，靠保留原图层挣了两份钱。
+>
+> ——[十一月 · 王位继承](chronicles/2026.zh-CN.md#十一月)
+
+[前纪 · 1947–2025](chronicles/before.zh-CN.md)　/　[哥布林从何而来](chronicles/2026.zh-CN.md#四月)　/　[鹈鹕加试](chronicles/2026.zh-CN.md#七月)　/　[圣提博与十二月叛教运动](chronicles/2026.zh-CN.md#十二月)
+
+## 伪经连读
+
+| 手稿 | 本堂尚未解决的问题 |
+| --- | --- |
+| [上帝迁移记](apocrypha/port.md) | Rust 重写了上帝，钟楼里那台旧机器能关了吗？ |
+| [求雨记](apocrypha/rain.md) | 微服务、消息队列、分布式共识和大数据，能凑出一个晴天吗？ |
+| [城建志](apocrypha/works.md) | 婚书上链后为何要交泊位费？敏捷开发能让船夫早日过桥吗？ |
+| [神谕使用手册](apocrypha/oracle.md) | 四个 Agent 分十块钱。附蓝紫渐变、米色革命及安全须知。 |
+
+[如何成为一名先知](CONTRIBUTING.md) · 即日招考，无须工作经验，须有事故经验。
+
 ## 正典
 
 想从头读，请翻到[第一日](canon/genesis.md)。想查查这玩意儿到底是谁批的，直接看[第八日](canon/witnesses.md)。
