@@ -15,17 +15,27 @@ This book is dedicated to everyone who made that possible.
 
 ## A reading for the impatient
 
-> The mason asked for one brick. The merchant gave him one marked `"1"`. He asked for one more.
+> On the sixth day God created man. On the seventh man invented Rust and rewrote God.
 >
-> The scaffolding was rated for ten.
+> The new God was memory-safe. Unfortunately the team hadn’t got round to porting miracles, so the first time someone prayed, God panicked.
 >
-> — [The Council of the Brick, IV](denominations/brick.md)
+> A priest filed a bug. The maintainer asked for the smallest prayer that would reproduce it.
+>
+> “Help.”
+>
+> — [The Port of the Almighty](apocrypha/port.md)
 
 ## Year-end edition · [The Annals of 2026](chronicles/2026.md)
 
-> On the first day the court painter was ordered to remove the king from the portrait. Eleven days later he received a second commission. It was the first time anyone had paid him for keeping the original layer.
+> In October Simon Willison wrote about an AI-built strategy game that looked the part but wasn’t much fun. He asked Claude to make it a lot more fun. To his slight embarrassment, it worked.
 >
-> — [November · The succession](chronicles/2026.md#november)
+> I’m a frontend developer. For years I’ve resented the product manager who stands behind me saying, “It needs to feel more premium. Can you make it more premium?”
+>
+> That article has really shaken me.
+>
+> What if it was me?
+>
+> — [October · The prompt nobody wanted to try](chronicles/2026.md#october)
 
 [Earlier history · 1947–2025](chronicles/before.md) · [The goblin inquiry](chronicles/2026.md#april) · [The pelican returns](chronicles/2026.md#july) · [Saint Tibo and the December schism](chronicles/2026.md#december)
 
@@ -35,8 +45,8 @@ This book is dedicated to everyone who made that possible.
 | --- | --- |
 | [The Port of the Almighty](apocrypha/port.md) | God runs on Rust now. Can we turn off the old machine in the bell tower? |
 | [Rain on Demand](apocrypha/rain.md) | Can microservices, a queue, distributed consensus and big data deliver one dry afternoon? |
-| [The Municipal Works](apocrypha/works.md) | Why does a marriage on the blockchain incur mooring fees? Can a bridge be agile? |
-| [The Oracle Manual](apocrypha/oracle.md) | Four agents share ten coins. Includes purple gradients, the beige reformation and safety advice. |
+| [The Municipal Works](apocrypha/works.md) | How many churches can you fit in a blockchain? Why is God in a meeting on Sunday? |
+| [The Oracle Manual](apocrypha/oracle.md) | Who watches the agents? Why does every AI-designed website start with 01? |
 
 [How to Become a Prophet](CONTRIBUTING.md) · No work experience required. Incident experience essential.
 
@@ -57,7 +67,7 @@ The [Law of the Scribes](canon/law.md) governs all six books. The first man to e
 
 ## The rest of the library
 
-- **Chronicles** · [The December Schism](chronicles/december.md) — An old teacher asks the oracle for his book back. A parable with sources.
+- **Chronicles** · [The December Schism](chronicles/december.md) — A lab votes to quit Claude. The deadline is midnight.
 - **Denominations** · [The Council of the Brick](denominations/brick.md) — Five schools of thought assemble under an increasingly precarious scaffold.
 - **Apocrypha** · [On Original Sin](apocrypha/ownership.md) · [The Lost Minutes of the Seventh Day](apocrypha/sprint.md) — Accounts of doubtful authority and excellent attendance.
 - **Confessions** · [Three depositions](confessions/book.md) — The backup, the tax rate and the little bell.

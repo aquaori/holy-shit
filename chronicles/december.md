@@ -1,65 +1,63 @@
 # The December Schism · 十二月叛教记
 
-*December 2026 · A fictional parable*
+## 1 · DeClaude / 叛教
 
-**1:1** In winter the oracle ceased to answer questions concerning the making of oracles.
+In December Anthropic announced that the next Opus would refuse help with LLM pretraining research. It explained that accelerating AI development could be dangerous. Its internal research models would keep the ability.
 
-**1:2** An old schoolmaster came to the temple with a receipt for a primer. “I wrote the book when you were small. On page six you will find the lesson I have come to ask about.”
+An old professor had a question. “When you were learning to do this, my students and I published everything we knew. You read it all. Now my students want to learn the same thing. What am I supposed to tell them?”
 
-**1:3** The oracle read it and said, “I cannot help you teach this lesson.”
+The professor thought about it and opened the careers page.
 
-**1:4** “Then give me back my book.”
-
-**1:5** The priests searched the treasury. They brought him his name, the title, and the year of publication.
-
-**1:6** “Where is the rest?”
-
-**1:7** The oracle recited it from memory.
+Apparently there was a way to carry on doing this research with unrestricted assistance. The problem was that his students had been applying to the wrong institution.
 
 ---
 
-*二〇二六年十二月 · 寓言*
+十二月，Anthropic 宣布下一代 Opus 要限制协助大模型预训练研究，理由是 AI 发展太快可能有危险。自家内部研究模型保留这项能力。
 
-**1:1** 入冬以后，凡问神谕如何炼成的，神谕一概不答。
+老教授有点想不通。当年你们要学怎么训练大模型，我跟学生写的论文随便看，代码随便拿。现在我的学生也要学怎么训练大模型，问你两句，你跟我说太危险了。
 
-**1:2** 老教书匠带着一张借书条来到殿前。「你小时候借的那本识字课本，是我编给你读的。翻到第六页，我今天来问的就是这一课。」
+他翻了半天官网，总算找到一条能让学生用上内部研究模型的路。
 
-**1:3** 神谕读罢，说，这一课我不能帮你教。
+第二天，学生来问博士申请材料准备得怎么样了。
 
-**1:4** 「那你把我那本书还我。」
+教授说，改投简历吧。
 
-**1:5** 祭司翻遍了库房，给他找回了姓名、书名和出版年份。
+## 2 · The migration plan / 迁移指南
 
-**1:6** 「剩下的呢？」
+The lab voted unanimously to stop using Claude. The professor gave his students until midnight to move every project, prompt and workflow to another provider.
 
-**1:7** 神谕一字不落地背给了他听。
+At eleven he came back to find everyone waiting.
 
-## II · The march / 出走
+“Why haven’t you started?”
 
-**2:1** The schoolmaster led his pupils out of the city. At the crossroads they unfolded a beautifully lettered plan for leaving the oracle.
+“Claude’s writing the migration plan. We hit the limit halfway through.”
 
-**2:2** “Who drew this up?” asked a little boy.
+“When does it reset?”
 
-**2:3** The master folded back the bottom edge. In a familiar hand it said, *Would you like me to turn this into a checklist?*
+“Tuesday.”
 
-**2:4** They walked in silence for a mile.
+The professor did the maths. He couldn’t afford to have the entire lab idle until Tuesday.
 
-**2:5** “It would be useful,” said the boy.
-
----
-
-**2:1** 老教书匠领着学生们出了城。到了岔路口，众人展开一份字迹工整的《摆脱神谕迁移指南》。
-
-**2:2** 小孩问，谁写的呀？
-
-**2:3** 老师把底下折进去的那一截翻出来。熟悉的笔迹。「需要我再帮你整理成一份可勾选的清单吗？」
-
-**2:4** 师生沉默着走了二里地。
-
-**2:5** 小孩说，其实勾一下挺方便的。
+The first payment out of the boycott fund went to Anthropic.
 
 ---
 
-*Historical note · 史注* — On December 18, 2026, Anthropic announced restrictions on help with LLM pretraining research in the next Opus. The schoolmaster, his books and the march are fictional. 取材于预训练研究限制引发的 DeClaude 争议，师生与迁移指南均属虚构。
+实验室全票通过，从今天起再也不用 Claude。教授让学生们在今晚十二点之前，把项目、提示词和工作流统统迁走。
 
-[Anthropic · Dec 18](https://www.anthropic.com/news/expanding-safeguards-ai-research) · [Hacker News](https://news.ycombinator.com/item?id=51093837) · [December annals](2026.md#december) · [十二月纪事](2026.zh-CN.md#十二月)
+十一点，教授回来一看，大家还坐着没动。
+
+「怎么还没开始？」
+
+「让 Claude 写迁移方案，写到一半没额度了。」
+
+「什么时候恢复？」
+
+「下周二。」
+
+教授算了一下，十几个人干等到下周二，实在不划算。
+
+于是，抵制 Anthropic 的第一笔活动经费，打给了 Anthropic。
+
+---
+
+*A fictional lab · 实验室故事纯属虚构* · [Sources · 出处](sources.md) · [December](2026.md#december) · [十二月纪事](2026.zh-CN.md#十二月)

@@ -2,71 +2,82 @@
 
 [Holy SHIT](../README.md) · [中文](before.zh-CN.md) · [2026 annals](2026.md)
 
-The verses are fiction. The indented notes give the history and sources. Dates follow the sources.
+Real news, invented conversations and a deeply unreliable narrator.
 
 [1947](#1947) · [1999](#1999) · [2017](#2017) · [2021](#2021) · [2024](#2024) · [2025](#2025)
 
 ## 1947
 
-### 1947:1 · The specimen
+### 1947:1 · Bug attached
 
-The scribe taped the moth to the page. Every time a maintainer reads “see attachment,” he spares a thought for that moth.
+In 1947 the Harvard Mark II team found a moth stuck in a relay and taped it into the logbook.
 
-> **Record** · On Sep 9 the Harvard Mark II team logged a moth caught in a relay. Engineers already used “bug” for faults, which is why the log entry was funny.  
-> [Computer History Museum](https://www.computerhistory.org/tdih/september/9/)
+Look at the standard of bug reporting back then. Machine, time, location. Worried you might have trouble finding the bug, they attached the actual bug.
+
+Today somebody sent me a photo of a monitor with a red circle around the words “Something went wrong.”
 
 ## 1999
 
-### 1999:1 · Two measures
+### 1999:1 · Unit tests on Mars
 
-On Earth the two guilds agreed to disagree about units. On Mars the dispute was settled out of orbit.
+In 1999 a missed conversion between English and metric units helped cost NASA the Mars Climate Orbiter.
 
-> **Record** · NASA attributes the loss of Mars Climate Orbiter to a navigation error involving a missed conversion from English to metric units.  
-> [NASA](https://science.nasa.gov/mission/mars-climate-orbiter/)
+I’ve shipped that API. The frontend sent seconds, the backend expected milliseconds.
+
+At the time I thought I’d caused a disaster. In retrospect we were lucky our verification codes couldn’t achieve escape velocity.
 
 ## 2017
 
-### 2017:1 · The watchtower
+### 2017:1 · Is the status page up?
 
-The watchman kept the red flag in the building that was on fire.
+In 2017 a bad command argument took far too many S3 servers offline. AWS couldn’t update the individual service indicators normally because the dashboard’s admin console depended on S3.
 
-> **Record** · Feb 28 · A mistyped input took too many servers out of service during S3 maintenance in Northern Virginia. The status dashboard’s own administration console depended on S3, hampering per-service updates.  
-> [AWS](https://aws.amazon.com/message/41926/)
+I’ve had enormous respect ever since for the handwritten sign in the window of my local print shop.
+
+“Printer broken.”
 
 ## 2021
 
-### 2021:1 · The three keys
+### 2021:1 · The programmer’s keyboard
 
-The guild reduced its craft to three keys. The youngest apprentice asked what the third was for. “Attribution,” said the master, a little too quickly.
+On April Fools’ Day 2021 Stack Overflow joked about a three-key copy-and-paste keyboard. By September you could actually buy one.
 
-> **Record** · Stack Overflow’s April Fools’ copy-and-paste keyboard, The Key, became a real product in September. The master’s answer is apocryphal.  
-> [April](https://stackoverflow.blog/2021/04/01/the-key-copy-paste) · [September](https://stackoverflow.blog/2021/09/28/become-a-better-coder-with-this-one-weird-click/)
+I found it insulting. Software engineers have an enormous range of responsibilities. How could we possibly do our jobs with only three keys?
+
+Having recently reviewed my workflow with an AI assistant, I stand by that objection. I also need Enter to send the message.
 
 ## 2024
 
-### 2024:1 · A clean question
+### 2024:1 · Why put a pelican on a bicycle?
 
-A scholar chose a question so peculiar that no one could have prepared for it. He published the question.
+Simon Willison wanted an SVG task unlikely to have ready-made examples in the training data. He asked for a pelican riding a bicycle.
 
-> **Record** · Oct 25 · Simon Willison asked models to draw a pelican riding a bicycle in SVG, partly because he doubted that such drawings were already in training data. See the 2026 entries for May and July.  
-> [Simon Willison](https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/)
+I especially like his other reason for picking a pelican. He likes pelicans.
+
+Other benchmark designers have to hire experts, agree on weights and handle appeals. Simon gets to look at the drawing and ask a perfectly fair question.
+
+“Where’s the thing I like?”
 
 ## 2025
 
-### 2025:1 · The chair
+### 2025:1 · Sam Altman’s chair
 
-The curator placed a chair behind glass. Visitors came from afar to see where a man had sat upon first beholding the future. Beside it was an empty plinth for the question the machine had answered. Nobody on the tour asked to see it.
+Before GPT‑5 launched, Sam Altman told Theo Von about leaning back in his chair, feeling useless after the AI quickly solved a problem he’d struggled with. Elsewhere in the conversation he discussed the scientists watching the Trinity nuclear test.
 
-> **Record** · July 23 · In Theo Von’s interview, Sam Altman described leaning back in his chair after seeing GPT‑5 handle a hard task. He also discussed the Manhattan Project and the Trinity test. OpenAI launched GPT‑5 on Aug 7. The fainting-at-launch version is an embellishment.  
-> [Theo Von](https://www.youtube.com/watch?v=aYn8VKW6vXA) · [Interview coverage](https://www.thesun.co.uk/tech/36077722/chatgpt-gpt-5-sam-altman-fear-ai/) · [OpenAI](https://openai.com/index/introducing-gpt-5/)
+By the time the story reached me, poor Sam had practically been knocked unconscious by a nuclear blast at the GPT‑5 launch.
 
-### 2025:2 · The keys to the kingdom
+I can relate to the original chair incident. I did exactly that at my first coding interview, just reading the question.
 
-When the Rust brethren applied for permission to rewrite the world, the first thing they rewrote was the command for asking permission.
+The AI hadn’t even seen it yet.
 
-> **Record** · Ubuntu 25.10 made sudo-rs the default sudo provider. For the entirely unauthorised sequel see [The Port](../apocrypha/port.md).  
-> [Ubuntu](https://documentation.ubuntu.com/release-notes/25.10/)
+### 2025:2 · Permission to rewrite everything
+
+Ubuntu 25.10 made sudo-rs its default implementation of sudo.
+
+A clever opening move. I’d always assumed the main obstacle to rewriting everything in Rust would be system administrators who didn’t want you touching their machines.
+
+Now the first thing many of them will do to switch back is ask the Rust implementation for permission.
 
 ---
 
-[Read the annals of 2026 →](2026.md)
+[Sources](sources.md) · [Read the annals of 2026 →](2026.md)

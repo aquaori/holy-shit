@@ -2,7 +2,7 @@
 
 **I** The canon tells one history. When a miracle contradicts an earlier miracle, the later author must account for the migration.
 
-**II** A chronicle gives the date of an earthly quarrel and names its sources in the margin. No words invented for a god shall be put in the mouth of a living person.
+**II** A chronicle gives the date of an earthly quarrel and lists its sources in the [archives](../chronicles/sources.md). No words invented for a god shall be put in the mouth of a living person.
 
 **III** The apocrypha may disagree with the canon and with one another. This is how the reader knows that several manuscripts survive.
 
@@ -14,7 +14,7 @@
 
 **一** 正典只记一部历史。后来的神迹若与前文相悖，须交代迁移经过。
 
-**二** 编年史记人间纷争，卷末注明年月与出处。替神编的话，不可安在活人头上。
+**二** 编年史记人间纷争，正文记年月，出处归入[史料索引](../chronicles/sources.md)。替神编的话，不可安在活人头上。
 
 **三** 伪经可以与正典相悖，彼此也可以。读者由此得知，传世的手稿不止一份。
 

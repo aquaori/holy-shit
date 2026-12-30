@@ -1,68 +1,110 @@
 # Rain on Demand · 求雨记
 
-*The parish once employed a man who looked up at the sky and rang a bell when it was about to rain. When he retired, the following arrangements were made.*
+## 1 · Microservices / 微服务
 
-*从前，堂里雇了个人，抬头看看天，快下雨就敲钟。他告老还乡以后，堂里做了如下安排。*
+God originally shipped the universe as a monolith. One call to `rain()` took care of the clouds, thunder, lightning and water. Then an architect pointed out that you shouldn’t have to redeploy the entire universe just to change the volume of the thunder.
 
-### I · Microservices / 微服务
+Now all four teams deploy independently.
 
-The office of weather was divided among the keepers of Cloud, Thunder, Lightning and Rain. Each keeper was given a little bell and the freedom to ring it without consulting the others.
+Yesterday Thunder succeeded, Lightning timed out and Rain failed to reserve inventory. Customer support asked the farmer for a screen recording. He sent them a six-minute video of his field.
 
-One afternoon the farmer heard thunder. His neighbour saw lightning. The invoice for the rain was beautifully itemised.
+They closed the ticket. They couldn’t see anything happening.
 
-天候司分成了云、雷、电、雨四处，各发一口小钟，往后各敲各的，不用等别处同意。
+---
 
-那天下午，庄稼汉听见了雷，邻居看见了闪电。雨水费账单上，明细列得很清楚。
+据说上帝最初创造的世界是个单体应用。调用一次下雨的函数，乌云、打雷、闪电、下雨全办了。后来架构师觉得耦合度太高，总不能为了把雷声调小一点，就把整个宇宙重新部署一遍吧？
 
-### II · The queue / 消息队列
+现在好了，四个团队都能独立上线。
 
-A farmer put in a prayer for rain. The priest gave him a slip marked *Accepted*.
+昨天下午打雷成功，闪电超时，雨水扣库存失败。客服让农民提供录屏，农民对着自家地拍了六分钟。
 
-After the harvest the farmer married off his daughter. Just as she stepped out in her good dress, a cloud arrived, very apologetic, with a slip in its hand.
+工单被关了。客服说，视频里看不出发生了什么。
 
-庄稼汉递了道求雨的祷文，祭司给他一张回执，上书「已受理」。
+## 2 · The queue / 消息队列
 
-收成过了，庄稼汉嫁女儿。新娘穿一身好衣裳刚迈过门槛，一朵云气喘吁吁地赶到，连声说对不住，手里攥着张条子。
+Too many farmers prayed at once during a drought. The engineers added a message queue. Average response time fell from three days to eight milliseconds.
 
-### III · At least once / 至少一次
+The farmer was impressed. He’d barely got to “Our Father” before an angel popped up to tell him his prayer had been accepted.
 
-The cloud poured out its water. The receipt got wet on the way back.
+The actual rain arrived two months later during his daughter’s outdoor wedding.
 
-So it rained again.
+He clicked Cancel. The cancellation went straight into the same queue.
 
-云把雨下完了。签收单送回去的路上淋湿了。
+---
 
-于是又下了一遍。
+遇上大旱，几百万农民同时祷告，服务器扛不住。工程师加了个消息队列，平均响应时间从三天降到了八毫秒。
 
-### IV · Distributed consensus / 分布式共识
+农民挺惊喜，以前磕三个头都没动静，现在脑门还没碰到地，天使就出来告诉他，您的求雨申请已受理。
 
-The river cut the valley in two. Three elders on the hill voted unanimously to declare the valley dry. The two in the valley were unable to attend.
+两个月后，女儿办露天婚礼，雨到了。
 
-河水把山谷两岸冲断了。山上三位长老全票通过，认定河谷仍在旱季。谷底两位因故未能出席。
+他赶紧点取消。取消请求也排进了那个队列。
 
-### V · Big data / 大数据
+## 3 · At least once / 至少一次
 
-The father bought a pump. That night the oracle examined the purchases of ten million households and recommended six more pumps.
+Heaven will keep sending rain until it gets a receipt. The farmer asked the courier why he’d brought a second downpour when he could see perfectly well that the wedding was already under water.
 
-By dawn it was right.
+“I know,” said the courier. “But your signature got wet.”
 
-做父亲的买了台抽水机。当夜，神谕查遍千万户人家的购物记录，又给他推荐了六台。
+---
 
-天亮时，还真让它说准了。
+天庭采用至少一次投递。农民问送雨的天使，你看这酒席都漂起来了，怎么还送第二遍？
 
-### VI · The restoration / 灾后重建
+天使说，我知道你收到了。可是你刚才签收的那个单子，字让雨洇了。
 
-The parish found the old man and offered him his job back.
+## 4 · Distributed consensus / 分布式共识
 
-“I’ll ring one bell,” he said.
+Five weather stations voted on whether the drought was over. Three on the hill reported no flooding. The two by the river had stopped responding.
 
-The elders agreed. Under the table they connected it to the other four.
+The majority agreed that it was safe to continue.
 
-堂里找回了老头，请他复职。
+The engineer who designed the system was particularly pleased. Losing two whole stations hadn’t interrupted the service for a second.
 
-「我只敲一口钟啊。」
+---
 
-长老们都说行。桌子底下，悄悄把另外四口接了上去。
+五个气象站投票决定还要不要继续下雨。山顶三个站都说没看见积水，河边两个站已经联系不上了。
+
+三票通过，继续下。
+
+设计这套分布式系统的工程师特别高兴。一下子挂了两个节点，业务愣是一秒钟都没停。
+
+## 5 · Kubernetes / 方舟上云
+
+Noah once saved the animals with one ark. A consultant spotted a single point of failure and recommended three replicas in separate availability zones.
+
+When the flood came all three were still Pending. None of the available nodes met the storage requirements.
+
+Noah asked the consultant if he knew how to swim.
+
+“Of course. Send me the address of the pool. I’ll try it in staging first.”
+
+---
+
+挪亚当年一艘方舟就救了那么多动物。后来顾问指出这是严重的单点故障，建议引入 Kubernetes，跨三个可用区各部署一艘。
+
+洪水来的时候，三艘方舟全在 Pending，没有节点能满足存储要求。
+
+挪亚问顾问，会游泳吗？
+
+顾问说会，您把泳池地址发我，我先在测试环境游一遍。
+
+## 6 · Big data / 大数据
+
+People used to believe God knew everything. Then they invented big data. God now knows you bought a refrigerator yesterday and thinks you could use six more.
+
+The farmer laughed at this and ordered a pump.
+
+By midnight he’d bought all seven. The recommendation team won an award. The rain team supplied a testimonial.
+
+---
+
+以前人们相信上帝无所不知。后来有了大数据，上帝知道你昨天买了台冰箱，并认为你今天可能还需要另外六台。
+
+农民看完这个笑话乐了，顺手下单买了台抽水机。
+
+到半夜，推荐的另外六台他也买了。
+
+年底推荐部门拿了个奖。上台领奖时，特意感谢了一直在给他们下雨的兄弟部门。
 
 ---
 
