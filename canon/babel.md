@@ -30,6 +30,30 @@
 
 **1:7** 他说，你们把一块砖描述得真好。可你们没说要。
 
+### II · Backwards compatibility
+
+**2:1** The foreman took the scribe aside. “These men are paid by the brick. Can you make it so that when an old hand says ‘Brick!’ he gets a brick?”
+
+**2:2** The scribe spent another seven years making this possible. At the dedication a mason cried “Brick!” and a brick was put into his hand.
+
+**2:3** “What if I want two?” asked the king.
+
+**2:4** The scribe showed him a small button marked “Advanced”.
+
+**2:5** The king had a look inside and cried “Brick!” again.
+
+### 二 · 向下兼容
+
+**2:1** 工头把文士拉到一边。「大伙儿按件拿钱。能不能让老伙计们跟以前一样，喊声『砖』就给砖？」
+
+**2:2** 文士又花了七年，总算做到了。竣工典礼上，泥瓦匠喊了一声「砖」，手里果然多了块砖。
+
+**2:3** 王问，「要两块呢？」
+
+**2:4** 文士指给他看，边上有个小小的「高级选项」。
+
+**2:5** 王点进去看了一眼，又喊了一声「砖」。
+
 ---
 
 [← The Flood · 大洪水](flood.md) · [The Council of the Brick · 一砖公会议](../denominations/brick.md) · [Kings · 列王纪 →](kings.md)

@@ -22,21 +22,21 @@ They’re the largest denomination now.
 
 ## 2 · Overengineering / 过度设计
 
-The wheel was invented to make heavy things easier to move. Then someone pointed out that a wheel developed specifically for a cart couldn’t easily be reused on a ship.
+Cain invented the wheel to get a heavy stone out of his field. Then someone pointed out that a wheel developed specifically for a cart couldn’t easily be reused on a ship.
 
 Three years later the engineers unveiled a fully extensible abstract wheel factory. Boats could now request a wheel too.
 
-To this day no boat has asked. Every morning the man with the cart makes two trips. The first is to bring the factory.
+To this day no boat has asked. Every morning Cain makes two trips. The first is to bring the factory.
 
 ---
 
-人类发明轮子是为了搬东西方便。后来有人提了个问题，你这轮子是给马车写死的，将来造船的部门也要用怎么办？
+该隐发明轮子，原是为了把田里的一块大石头运出去。后来有人提了个问题，你这轮子是给马车写死的，将来造船的部门也要用怎么办？
 
 工程师花了三年，搞了一套高度可扩展的抽象轮子工厂。现在造船的也能随时申请一个轮子了。
 
 至今没有一艘船申请过。
 
-倒是原来推车那哥们，每天得多跑一趟，先把工厂搬过去。
+倒是该隐每回下地都得多跑一趟，先把工厂搬过去。
 
 ## 3 · Agile / 敏捷开发
 
@@ -86,7 +86,7 @@ The ferry was overcrowded, so the mayor commissioned a bridge. It opened on time
 
 The mayor failed his annual review. In January he’d promised to double the number of paying passengers.
 
-They put a turnstile on the bridge.
+They put a tollbooth on the bridge. Every crossing comes with a free ferry ticket.
 
 ---
 

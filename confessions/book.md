@@ -4,7 +4,7 @@
 
 *以下三份供词纯属虚构。为保护当事人，姓名一律以职务代替。本堂规模很小，效果有限。*
 
-## I · The Substitute / 代班
+## I · The Backup Administrator / 备份管理员
 
 Forgive me, Father. Eight years ago I wrote a script to send a message to the parish every morning at six.
 
@@ -28,7 +28,7 @@ This morning at six I heard my phone go off.
 
 *[A similar sound is attested in The Flood 1:2.](../canon/flood.md) · [这声音在《大洪水》1:2 中也有记载。](../canon/flood.md)*
 
-## II · The Blameless Developer / 清白之人
+## II · The Frontend Developer / 前端程序员
 
 I spent the morning hunting down the bastard who made the tax rate depend on the width of the browser window.
 
@@ -42,7 +42,7 @@ I spent the afternoon explaining to the new boy that he had to understand the ci
 
 下午我跟新来的小伙子讲了讲当时的历史背景。
 
-## III · The Little Bell / 小铃铛
+## III · The Growth Manager / 增长负责人
 
 “Father, I have lied to four hundred thousand people.”
 

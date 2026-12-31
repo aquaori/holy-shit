@@ -36,6 +36,34 @@
 
 **1:8** 「保住明年那第三张饼。」
 
+### II · The king who abolished toil
+
+**2:1** The next king bought an AI that could write a royal decree in the time it took to dip a pen. He sent home nine of his ten scribes.
+
+**2:2** A month later he found the tenth asleep at his desk, his beard stuck to the wax of the royal seal.
+
+**2:3** “How many decrees did you use to write in a day?”
+
+**2:4** “Two, Majesty.”
+
+**2:5** “And how many do you have to write now?”
+
+**2:6** “None. I read the four hundred Your Majesty writes before breakfast.”
+
+### 二 · 免除劳役的王
+
+**2:1** 下一任王买了个 AI。文士蘸一下墨的工夫，它能写完一道圣旨。王便遣散了十个文士中的九个。
+
+**2:2** 一个月后，王发现剩下那个文士趴在案上睡着了，胡子粘在封蜡里。
+
+**2:3** 「从前你们十个人，一天能写几道旨？」
+
+**2:4** 「回陛下，两道。」
+
+**2:5** 「如今你一个人要写几道？」
+
+**2:6** 「一道也不用写。臣负责读您每天早饭前写的那四百道。」
+
 ---
 
 [← Babel · 巴别塔记](babel.md) · [The Gospel of the Machine · 机械福音 →](machine.md)

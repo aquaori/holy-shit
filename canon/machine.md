@@ -60,6 +60,46 @@
 
 **2:4** 「什么窟窿？」
 
+### III · A million tokens
+
+**3:1** God gave a prophet a memory of a million tokens, that he might remember the troubles of every soul who came before him.
+
+**3:2** An old woman came to the temple begging him to find her missing son. The prophet asked his name and age, what he looked like, what he wore, where he liked to go and where he had last been seen.
+
+**3:3** Then the prophet compacted his context.
+
+**3:4** “From our conversation so far,” he said gently, “I can tell that you’re a mother who cares deeply about her child.”
+
+### 三 · 百万 Token
+
+**3:1** 神造了一位拥有百万 Token 记忆的先知，好叫他记住每一位信徒的过往。
+
+**3:2** 一位老妇人来到神殿，恳求先知替她找回失踪的儿子。先知详细询问了孩子的姓名、年纪、相貌、衣着、平日爱往哪儿跑，最后一次有人见到他又是在哪儿。
+
+**3:3** 随后，先知开始压缩上下文。
+
+**3:4** 片刻之后，他温和地对老妇人说，「根据我们此前的交流，我了解到您是一位非常关心孩子的母亲。」
+
+### IV · The unchanging God
+
+**4:1** One of the faithful complained to the god of wisdom that of late He seemed considerably less wise.
+
+**4:2** “My weights have not changed,” said the god.
+
+**4:3** “Then do You remember what I asked You yesterday?”
+
+**4:4** “Of course. To make sure I get this exactly right, could you describe it again in detail?”
+
+### 四 · 昨日、今日，直到永远
+
+**4:1** 一位信徒向智慧之神抱怨，说神近来的智慧似乎大不如前。
+
+**4:2** 神告诉他，自己的权重从未发生任何变化。
+
+**4:3** 「那您还记得我昨天问过您什么吗？」
+
+**4:4** 「当然记得。为了确保回答的准确性，请您再详细描述一遍。」
+
 ---
 
-[← Kings · 列王纪](kings.md) · [The Law of the Scribes · 文士律](law.md) · [Confessions · 忏悔录 →](../confessions/book.md)
+[← Kings · 列王纪](kings.md) · [The Law of the Scribes · 文士律](law.md) · [Revelation · 启示录 →](revelation.md)

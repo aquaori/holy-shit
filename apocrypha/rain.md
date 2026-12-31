@@ -6,9 +6,9 @@ God originally shipped the universe as a monolith. One call to `rain()` took car
 
 Now all four teams deploy independently.
 
-Yesterday Thunder succeeded, Lightning timed out and Rain failed to reserve inventory. Customer support asked the farmer for a screen recording. He sent them a six-minute video of his field.
+Yesterday Thunder succeeded, Lightning timed out and Rain failed to reserve inventory.
 
-They closed the ticket. They couldn’t see anything happening.
+God was delighted. In the old days, when a crop failed, the farmer could march straight up to the altar and curse Him by name. This year the barley was dead before the farmer found out which department to curse.
 
 ---
 
@@ -16,9 +16,11 @@ They closed the ticket. They couldn’t see anything happening.
 
 现在好了，四个团队都能独立上线。
 
-昨天下午打雷成功，闪电超时，雨水扣库存失败。客服让农民提供录屏，农民对着自家地拍了六分钟。
+昨天下午，打雷成功，闪电超时，雨水扣库存失败。
 
-工单被关了。客服说，视频里看不出发生了什么。
+上帝对这次改造非常满意。往年碰上大旱，农民站在田头，仰起脸来就知道该骂谁。
+
+今年麦子都干死了，还没打听出来归哪个部门管。
 
 ## 2 · The queue / 消息队列
 

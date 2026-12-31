@@ -38,6 +38,26 @@
 
 **1:9** 老挪亚一屁股坐在木头上。屋里叮的一声，从前他很爱听。
 
+### II · The drill
+
+**2:1** The two Noahs went over the restore procedure. They had restored the animals, the vineyards and the man charged with saving them. They had also restored the scheduled job that made it rain.
+
+**2:2** The younger Noah suggested they disable it. The elder showed him the greyed-out button. “Only the man who created the job can do that.”
+
+**2:3** They knelt together and called upon the Lord. From the far side of the hill came an answering voice.
+
+**2:4** “Don’t bother. I’ve got Him on the line. Which bloody Noah are you?”
+
+### 二 · 灾备演练
+
+**2:1** 两个挪亚凑在一块儿查恢复记录。牲畜、葡萄园、奉命拯救它们的人都恢复了。定时下大雨的任务也恢复了。
+
+**2:2** 小挪亚说，那把任务停了呀。老挪亚指着灰掉的按钮说，「只有创建者本人能停。」
+
+**2:3** 二人一同跪下，呼求上主。山那头果然有人应声。
+
+**2:4** 「别打了，我这边已经接通了。你俩又他妈是哪一轮的？」
+
 ---
 
 [← Acts of the Two Witnesses · 见证人行传](witnesses.md) · [Babel · 巴别塔记 →](babel.md)

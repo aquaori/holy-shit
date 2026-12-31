@@ -6,9 +6,9 @@ God made humans to manage the world for Him. Humans invented agents to manage it
 
 God and humans now spend most of the day checking what the things they created have been up to.
 
-Yesterday a man watched his agent open a terminal, run three commands and sit there doing absolutely nothing for forty minutes. He was furious.
+It took God several thousand years to wonder whether He might have been better off doing the work Himself.
 
-He posted the recording. God left a comment. “Oh, so it bothers you when you’re the one watching.”
+Man lasted a fortnight. He is now building a second agent to watch the first.
 
 ---
 
@@ -16,13 +16,15 @@ He posted the recording. God left a comment. “Oh, so it bothers you when you�
 
 现在上帝和人类每天的主要工作，都是检查自己创造的东西到底在干什么。
 
-昨天有个程序员盯着屏幕，眼看 Agent 打开终端，敲了三行命令，然后一动不动地坐了四十分钟。他气得把这段录像发到了网上。
+过了几千年，上帝才开始怀疑，这活儿当初自己干是不是还快一点。
 
-上帝在底下评论，原来你也知道着急啊。
+人类只用了两个礼拜。
+
+目前人类正在研究怎么再弄一个 Agent，专门盯着头一个。
 
 ## 2 · AI coding / AI 编程
 
-A programmer worried that AI might take his job, so he spent six months learning to use it. By the end he could give an AI a very precise description of what he didn’t understand about the code it had written.
+A temple programmer worried that AI might take his job, so he spent six months learning to use it. By the end he could give an AI a very precise description of what he didn’t understand about the code it had written.
 
 During a meeting his boss asked why they still needed him if the AI wrote all the code.
 
@@ -36,7 +38,7 @@ There was a long pause.
 
 ---
 
-程序员担心被 AI 取代，苦学了半年 AI 编程。现在他已经能非常熟练地向 AI 描述，自己究竟看不懂 AI 写的哪部分代码了。
+神殿的程序员担心被 AI 取代，苦学了半年 AI 编程。现在他已经能非常熟练地向 AI 描述，自己究竟看不懂 AI 写的哪部分代码了。
 
 老板问，代码全是 AI 写的，那我留你干什么？
 
@@ -48,25 +50,29 @@ There was a long pause.
 
 ## 3 · AI design / AI 审美
 
-Developers got sick of AI websites with little round cards inside big round cards, purple gradients and a pill that says “Powered by AI”.
+After the fall of Babel, God scattered men across the earth, gave them different languages and told them to build their own temples.
 
-So they wrote a design skill. It taught the model to use warm beige, editorial serif type and a very large number in the top left corner.
+He went down to inspect the work. Every temple was a large rounded card containing three smaller rounded cards, under a blue and purple sky. In the upper right floated a little pill. “Powered by AI.”
 
-Thousands of developers installed it. The web now has two websites.
+A priest wrote a design skill to rid the earth of this sameness. Thousands of builders installed it.
 
-One of them says 01 in the corner. Nobody has found 02.
+At last there were two websites.
+
+The other one was beige. In the top left, in a magnificent serif face, it said 01. The search for 02 continues.
 
 ---
 
-程序员受够了 AI 生成的网页。大圆角卡片套小圆角卡片，蓝紫渐变，右上角再粘个胶囊写着「AI 驱动」。
+巴别塔倒了以后，神把人分散到各地，叫他们各说各的话，各建各的神殿。
 
-于是有人专门写了个 Skill 教 AI 做设计。背景换成米色，标题用大号衬线体，左上角放一个巨大的 01，营造杂志感。
+神下去巡视，发现各地的神殿都是大圆角卡片套三张小圆角卡片，天上一律蓝紫渐变，右上角悬着一粒胶囊，上书「AI 驱动」。
 
-几千个开发者把这份 Skill 装上了。
+有位祭司实在看不下去，连夜写了份设计 Skill，教 AI 如何摆脱千篇一律的审美。各地工匠争相安装。
 
-从此互联网上终于有了第二种网页。
+从此，世上终于有了第二种网页。
 
-我找了很久，没找到 02。
+米色的。左上角用硕大的衬线体写着 01。
+
+至今仍有探险队在寻找 02。
 
 ## 4 · Startups / AI 套壳创业
 

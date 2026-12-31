@@ -2,8 +2,8 @@
 
 [2026](2026.md) · [中文年鉴](2026.zh-CN.md) · [Before 2026](before.md) · [前纪](before.zh-CN.md)
 
-The events have sources. The conversations, office procedures and first-person anecdotes belong to the comedy. The third coming is on us.  
-资料对应真实事件。对话、公司流程和第一人称经历均属虚构。第三次降临由本堂自行安排。
+Match entries by verse number. These links give the earthly inspiration, including company statements and community accounts. The miracles and dialogue are fiction. 12:6 is entirely our invention.<br>
+按节号查人间原型。下列资料含公司声明和社区自述。神迹与对白纯属虚构。12:6 的第三次降临由本堂自行安排。
 
 ## 2026
 

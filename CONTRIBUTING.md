@@ -24,8 +24,8 @@ He was ordained on the spot.
 
 ## The commandments · 戒律
 
-1. Tell us what happened before you make fun of it. If we have to read the [sources](chronicles/sources.md) to get the joke, give us the missing bit up front.  
-   先把谁干了什么蠢事讲清楚，再开涮。要是读者非得翻[史料](chronicles/sources.md)才看懂笑点，就把漏掉的那句话写回开头。
+1. Leave the names of merchants and kings in the [archives](chronicles/sources.md). Tell us what happened to the poor bastard who bought the miracle. If we have to follow the link to laugh, the story is missing a line.<br>
+   商号和人名留在[史料索引](chronicles/sources.md)。经文里讲讲那个花钱买了神迹的倒霉蛋后来怎么样了。要是得点开链接才笑得出来，故事里就还少一句话。
 2. Thou shalt not demand the removal of a verse merely because the tool in it pays thy rent.  
    不可因为经文讥讽的技术恰好养活了你，就要求删经。
 3. When a merchant saith his tool can do all things, write down the date.  

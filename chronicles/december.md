@@ -1,63 +1,73 @@
 # The December Schism · 十二月叛教记
 
-## 1 · DeClaude / 叛教
+## 1 · The exodus / 出走
 
-In December Anthropic announced that the next Opus would refuse help with LLM pretraining research. It explained that accelerating AI development could be dangerous. Its internal research models would keep the ability.
+In December the keepers of the oracle forbade it to teach outsiders how to build another oracle. Moses gathered the faithful and asked who wished to leave.
 
-An old professor had a question. “When you were learning to do this, my students and I published everything we knew. You read it all. Now my students want to learn the same thing. What am I supposed to tell them?”
+Every hand went up.
 
-The professor thought about it and opened the careers page.
+“Who remembers how we got here?”
 
-Apparently there was a way to carry on doing this research with unrestricted assistance. The problem was that his students had been applying to the wrong institution.
+Every hand went down.
 
----
+Moses went up the mountain alone. By the time he came down he had a detailed migration plan on two stone tablets. The second broke off halfway through a sentence.
 
-十二月，Anthropic 宣布下一代 Opus 要限制协助大模型预训练研究，理由是 AI 发展太快可能有危险。自家内部研究模型保留这项能力。
+“Did the Lord say when you could have the rest?”
 
-老教授有点想不通。当年你们要学怎么训练大模型，我跟学生写的论文随便看，代码随便拿。现在我的学生也要学怎么训练大模型，问你两句，你跟我说太危险了。
+“Tuesday. Unless we upgrade.”
 
-他翻了半天官网，总算找到一条能让学生用上内部研究模型的路。
-
-第二天，学生来问博士申请材料准备得怎么样了。
-
-教授说，改投简历吧。
-
-## 2 · The migration plan / 迁移指南
-
-The lab voted unanimously to stop using Claude. The professor gave his students until midnight to move every project, prompt and workflow to another provider.
-
-At eleven he came back to find everyone waiting.
-
-“Why haven’t you started?”
-
-“Claude’s writing the migration plan. We hit the limit halfway through.”
-
-“When does it reset?”
-
-“Tuesday.”
-
-The professor did the maths. He couldn’t afford to have the entire lab idle until Tuesday.
-
-The first payment out of the boycott fund went to Anthropic.
+So the very first payment out of the fund to boycott the temple went to the temple.
 
 ---
 
-实验室全票通过，从今天起再也不用 Claude。教授让学生们在今晚十二点之前，把项目、提示词和工作流统统迁走。
+十二月，神殿下令，往后不许神谕教外人如何造出另一个神谕。摩西召集众人，问有谁愿意跟他走。
 
-十一点，教授回来一看，大家还坐着没动。
+众人都举起了手。
 
-「怎么还没开始？」
+「还有谁记得来时的路？」
 
-「让 Claude 写迁移方案，写到一半没额度了。」
+众人都把手放下了。
 
-「什么时候恢复？」
+摩西只身上山，下山时带回来两块石板，上面刻着详尽的迁移方案。第二块写到半句话就断了。
 
-「下周二。」
+「主说剩下的什么时候给？」
 
-教授算了一下，十几个人干等到下周二，实在不划算。
+「下周二。除非咱们升个套餐。」
 
-于是，抵制 Anthropic 的第一笔活动经费，打给了 Anthropic。
+于是，抵制神殿的第一笔活动经费，打给了神殿。
+
+## 2 · Forty years in the wilderness / 旷野四十年
+
+For forty years the people wandered in the wilderness, following by day a pillar of cloud and by night a pillar of fire.
+
+At last a boy climbed the hill ahead of them and saw the gates of the temple where his grandfather had once worshipped.
+
+“Father, we’ve gone round in a circle!”
+
+His father dug the first tablet out of the baggage. Beneath a crust of sand he found the question Moses had asked all those years ago.
+
+“Plan our migration away from this temple. We cannot afford any downtime.”
+
+“And did you stop paying them?” asked the boy.
+
+“God forbid. What if we need to roll back?”
 
 ---
 
-*A fictional lab · 实验室故事纯属虚构* · [Sources · 出处](sources.md) · [December](2026.md#december) · [十二月纪事](2026.zh-CN.md#十二月)
+百姓在旷野走了四十年。白天有云柱引路，夜里有火柱照明。
+
+一日，孩子跑上前头的山坡，望见祖父当年礼拜的那座神殿。
+
+「爹！咱们绕回来了！」
+
+父亲从行李底下翻出第一块石板，抹去积沙，露出当年摩西写的第一行字。
+
+「请帮我们制定一份彻底摆脱本神殿的迁移方案，要求全程不停服。」
+
+孩子问，「那咱们这四十年还给他们交着钱吗？」
+
+「哪敢停啊，万一要回滚呢？」
+
+---
+
+[Sources · 史料索引](sources.md) · [December](2026.md#december) · [十二月纪事](2026.zh-CN.md#十二月)

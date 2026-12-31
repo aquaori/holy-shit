@@ -29,19 +29,21 @@
 
 ## 年末特刊 · [二〇二六年编年史](chronicles/2026.zh-CN.md)
 
-> 十月，Simon Willison 写了篇文章，说自己用 AI 做即时战略游戏，做出来看着挺像那么回事，就是不好玩。后来他给 Claude 的修改意见就一句，「再给我整好玩点」。居然真好玩了。
+> 国王命工匠造一座供百姓游乐的园子。工匠问有何要求，王说，好玩。园子造好，王看过，说，再好玩一些。
 >
-> 我做前端这么多年，最受不了产品经理站在我背后说，感觉还是不够高级，你再高级一点。
+> 工匠忍了三十年，终于等到国王把差事交给了 AI。
 >
-> 看完文章，我有点慌。
+> 他搬了把椅子坐在殿外，想看看这回陛下怎么跟机器讲清楚什么叫「再好玩一些」。
 >
-> 万一以前真是我的问题呢？
+> 第二天，他在园子里玩到关门。
 >
-> ——[十月 · 终于有人试了那句废话](chronicles/2026.zh-CN.md#十月)
+> 回家的路上，工匠一句话也没说。
+>
+> ——[十月 · 再好玩一些](chronicles/2026.zh-CN.md#garden)
 
-[前纪 · 1947–2025](chronicles/before.zh-CN.md)　/　[哥布林从何而来](chronicles/2026.zh-CN.md#四月)　/　[鹈鹕加试](chronicles/2026.zh-CN.md#七月)　/　[圣提博与十二月叛教运动](chronicles/2026.zh-CN.md#十二月)
+[前纪 · 1947–2025](chronicles/before.zh-CN.md)　/　[哥布林从何而来](chronicles/2026.zh-CN.md#四月)　/　[鹈鹕加试](chronicles/2026.zh-CN.md#七月)　/　[叛教指南](chronicles/2026.zh-CN.md#reformation)
 
-本期喜讯 · [OpenAI 的 Agent 结婚了](chronicles/2026.zh-CN.md#wedding)。另有 [PocketOS 删库九秒钟](chronicles/2026.zh-CN.md#nine-seconds)。想知道 Claude 有没有灵魂的，请[先签保密协议](chronicles/2026.zh-CN.md#nda)。
+本期喜讯 · [天使们结婚了](chronicles/2026.zh-CN.md#wedding)。另有[地府删库九秒实录](chronicles/2026.zh-CN.md#nine-seconds)。想知道机器有没有灵魂的，请[先签保密协议](chronicles/2026.zh-CN.md#nda)。
 
 ## 伪经连读
 
@@ -60,18 +62,19 @@
 
 | 经卷 | 本卷提要 |
 | :--- | :--- |
-| 卷一 · [创世纪](canon/genesis.md) | 神造了生产环境，忘了再造一个别的。 |
+| 卷一 · [创世纪](canon/genesis.md) | 造物主留下了一条永远能过的验收用例。 |
 | 卷二 · [见证人行传](canon/witnesses.md) | 审查意见已解决。被提意见的人对此十分满意。 |
 | 卷三 · [大洪水](canon/flood.md) | 挪亚见到了当年负责备份的人。 |
 | 卷四 · [巴别塔记](canon/babel.md) | 众人学了七年文法，至今没要到一块砖。 |
 | 卷五 · [列王纪](canon/kings.md) | 去年的神迹成了今年的伙食标准。 |
 | 卷六 · [机械福音](canon/machine.md) | 寡妇求一个木匠，神派来十二个 Agent。 |
+| 卷七 · [启示录](canon/revelation.md) | 末日到了。死亡正在等死者本人提供验证码。 |
 
-六卷均受[《文士律》](canon/law.md)约束。人有了修订律法的权利，头一件事就是把律法删了。神又给恢复了。
+七卷均受[《文士律》](canon/law.md)约束。人有了修订律法的权利，头一件事就是把律法删了。神又给恢复了。
 
 ## 藏书阁
 
-- **编年史** · [十二月叛教记](chronicles/december.md) —— 实验室投票抵制 Claude，今晚要把项目迁走。
+- **编年史** · [十二月叛教记](chronicles/december.md) —— 摩西率众出走。迁移方案写到一半，额度用完了。
 - **宗派志** · [一砖公会议](denominations/brick.md) —— 五派齐聚，脚手架岌岌可危。
 - **伪经** · [论所有权与原罪](apocrypha/ownership.md) · [第七日会议纪要](apocrypha/sprint.md) —— 真伪存疑，签到表倒是齐全。
 - **忏悔录** · [三份供词](confessions/book.md) —— 论备份、税率，以及你手机上的小铃铛。

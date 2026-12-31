@@ -56,6 +56,30 @@
 
 **1:10** 「主啊，您要看的是第十一件。改回去的事，得看第十二件。」
 
+### II · Give us this day
+
+**2:1** God sent the witnesses to the bakery to see what had become of the hungry. They came back with excellent news. The queue was gone.
+
+**2:2** “And the baker?”
+
+**2:3** “He’s had no complaints since he started issuing bricks.”
+
+**2:4** “Where is he?”
+
+**2:5** “He saw the first man coming back and got the hell out of there.”
+
+### 二 · 日用的饮食
+
+**2:1** 神差二人去饼铺看看领粮的人怎么样了。二人回来报喜，说已经没人排队了。
+
+**2:2** 「饼师那边呢？」
+
+**2:3** 「自打改发砖头，一起投诉都没接到过。」
+
+**2:4** 「他人呢？」
+
+**2:5** 「看见头一个领完砖的人往回走，他就跑了。」
+
 ---
 
 [← Genesis · 创世纪](genesis.md) · [The Flood · 大洪水 →](flood.md)

@@ -27,19 +27,19 @@ This book is dedicated to everyone who made that possible.
 
 ## Year-end edition · [The Annals of 2026](chronicles/2026.md)
 
-> In October Simon Willison wrote about an AI-built strategy game that looked the part but wasn’t much fun. He asked Claude to make it a lot more fun. To his slight embarrassment, it worked.
+> A king commissioned a pleasure garden. His brief was “Make it fun.” His feedback was “Make it more fun.”
 >
-> I’m a frontend developer. For years I’ve resented the product manager who stands behind me saying, “It needs to feel more premium. Can you make it more premium?”
+> After thirty years of this the gardener finally saw the contract go to an AI. He pulled up a chair outside the palace to hear His Majesty try explaining to a machine what on earth “more fun” meant.
 >
-> That article has really shaken me.
+> The next day the gardener stayed in the park until closing time.
 >
-> What if it was me?
+> He didn’t say a word the whole way home.
 >
-> — [October · The prompt nobody wanted to try](chronicles/2026.md#october)
+> — [October · Make it more fun](chronicles/2026.md#garden)
 
-[Earlier history · 1947–2025](chronicles/before.md) · [The goblin inquiry](chronicles/2026.md#april) · [The pelican returns](chronicles/2026.md#july) · [Saint Tibo and the December schism](chronicles/2026.md#december)
+[Earlier history · 1947–2025](chronicles/before.md) · [The goblin inquiry](chronicles/2026.md#april) · [The pelican returns](chronicles/2026.md#july) · [How to leave the faith](chronicles/2026.md#reformation)
 
-Wedding notices · [The OpenAI agents got married](chronicles/2026.md#wedding). Elsewhere, [nine seconds in production](chronicles/2026.md#nine-seconds) and [a question for God under NDA](chronicles/2026.md#nda).
+Wedding notices · [The angels got married](chronicles/2026.md#wedding). Also in this issue, [nine seconds in Hell](chronicles/2026.md#nine-seconds). To find out whether machines have souls, [sign here](chronicles/2026.md#nda).
 
 ## Four disputed manuscripts
 
@@ -58,18 +58,19 @@ Begin on [the first day](canon/genesis.md). If you are here to find out who sign
 
 | Book | What came to pass |
 | :--- | :--- |
-| I · [Genesis](canon/genesis.md) | God creates Production and neglects to create anywhere else. |
+| I · [Genesis](canon/genesis.md) | The Lord writes a test that will pass for all eternity. |
 | II · [Acts of the Two Witnesses](canon/witnesses.md) | An objection is resolved to the satisfaction of the man it was raised against. |
 | III · [The Flood](canon/flood.md) | Noah gets to meet the man responsible for the backup. |
 | IV · [Babel](canon/babel.md) | A request for a single brick takes seven years to prepare. |
 | V · [Kings](canon/kings.md) | A miracle becomes next year's catering budget. |
 | VI · [The Gospel of the Machine](canon/machine.md) | A widow asks for a carpenter. Twelve agents answer. |
+| VII · [Revelation](canon/revelation.md) | The end is nigh. Death needs a six-digit code from the deceased. |
 
-The [Law of the Scribes](canon/law.md) governs all six books. The first man to exercise his right to edit the law struck it out. God reverted the change.
+The [Law of the Scribes](canon/law.md) governs all seven books. The first man to exercise his right to edit the law struck it out. God reverted the change.
 
 ## The rest of the library
 
-- **Chronicles** · [The December Schism](chronicles/december.md) — A lab votes to quit Claude. The deadline is midnight.
+- **Chronicles** · [The December Schism](chronicles/december.md) — Moses leads an exodus on a limited plan.
 - **Denominations** · [The Council of the Brick](denominations/brick.md) — Five schools of thought assemble under an increasingly precarious scaffold.
 - **Apocrypha** · [On Original Sin](apocrypha/ownership.md) · [The Lost Minutes of the Seventh Day](apocrypha/sprint.md) — Accounts of doubtful authority and excellent attendance.
 - **Confessions** · [Three depositions](confessions/book.md) — The backup, the tax rate and the little bell.

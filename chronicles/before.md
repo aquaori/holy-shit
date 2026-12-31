@@ -2,7 +2,7 @@
 
 [Holy SHIT](../README.md) · [中文](before.zh-CN.md) · [2026 annals](2026.md)
 
-Real news, invented conversations and a deeply unreliable narrator.
+The [archives](sources.md) give the earthly accounts. We take full responsibility for the gods.
 
 [1947](#1947) · [1999](#1999) · [2017](#2017) · [2021](#2021) · [2024](#2024) · [2025](#2025)
 
@@ -10,85 +10,89 @@ Real news, invented conversations and a deeply unreliable narrator.
 
 ### 1947:1 · Bug attached
 
-In 1947 the Harvard Mark II team found a moth stuck in a relay and taped it into the logbook.
+In ancient times a moth got into a relay. The priests prised it out, wrote down the hour, the machine and the relay number, and taped the moth to the page.
 
-Look at the standard of bug reporting back then. Machine, time, location. Worried you might have trouble finding the bug, they attached the actual bug.
+Programmers still make pilgrimages to see the manuscript. One stood before it and wept.
 
-Today somebody sent me a photo of a monitor with a red circle around the words “Something went wrong.”
+The last bug report he’d received read, in full, “Still doesn’t work.”
 
 ## 1999
 
-### 1999:1 · Unit tests on Mars
+### 1999:1 · A unit test on Mars
 
-In 1999 a missed conversion between English and metric units helped cost NASA the Mars Climate Orbiter.
+Men sent a ship to Mars. One guild worked in imperial units, the other in metric. A conversion was missed at the handover and the ship was lost.
 
-I’ve shipped that API. The frontend sent seconds, the backend expected milliseconds.
+God summoned the angels formerly stationed at Babel and demanded to know why they had confounded the tongues of men again.
 
-At the time I thought I’d caused a disaster. In retrospect we were lucky our verification codes couldn’t achieve escape velocity.
+“Lord, we were nowhere near it. Both sides spoke English.”
 
 ## 2017
 
-### 2017:1 · Is the status page up?
+### 2017:1 · A sign in the heavens
 
-In 2017 a bad command argument took far too many S3 servers offline. AWS couldn’t update the individual service indicators normally because the dashboard’s admin console depended on S3.
+An angel in charge of cloud storage mistyped a parameter. Nothing could be fetched from half the sky.
 
-I’ve had enormous respect ever since for the handwritten sign in the window of my local print shop.
+He hurried to update the status page so that the world might know what could no longer be fetched.
 
-“Printer broken.”
+The tool for updating the status page had to be fetched from that half of the sky.
+
+A shop at the foot of the mountain solved the same engineering problem with a single sheet of paper. In very bad handwriting it said “Printer broken.”
 
 ## 2021
 
-### 2021:1 · The programmer’s keyboard
+### 2021:1 · Three keys
 
-On April Fools’ Day 2021 Stack Overflow joked about a three-key copy-and-paste keyboard. By September you could actually buy one.
+On April Fools’ Day the great temple of programming questions offered a keyboard with just three keys, enough to copy and paste the answers.
 
-I found it insulting. Software engineers have an enormous range of responsibilities. How could we possibly do our jobs with only three keys?
+The guild took offence. Thousands of comments appeared beneath the announcement.
 
-Having recently reviewed my workflow with an AI assistant, I stand by that objection. I also need Enter to send the message.
+The priests read them all and acted on the most popular request.
+
+The keyboards shipped in September.
 
 ## 2024
 
-### 2024:1 · Why put a pelican on a bicycle?
+### 2024:1 · The origin of the pelican
 
-Simon Willison wanted an SVG task unlikely to have ready-made examples in the training data. He asked for a pelican riding a bicycle.
+Whenever a new god appeared, a scholar asked it to draw a pelican riding a bicycle in SVG.
 
-I especially like his other reason for picking a pelican. He likes pelicans.
+His disciples debated the choice. Such short legs would test a god’s grasp of geometry, said one. Such a rare sight was unlikely to occur in the training data, said another.
 
-Other benchmark designers have to hire experts, agree on weights and handle appeals. Simon gets to look at the drawing and ask a perfectly fair question.
+“Then wouldn’t a giraffe knitting upside down be an even better test?”
 
-“Where’s the thing I like?”
+The scholar looked up, puzzled.
+
+“What would I do with a picture of that? I like pelicans.”
 
 ## 2025
 
-### 2025:1 · Sam Altman’s chair
+### 2025:1 · The prophet’s chair
 
-Before GPT‑5 launched, Sam Altman told Theo Von about leaning back in his chair, feeling useless after the AI quickly solved a problem he’d struggled with. Elsewhere in the conversation he discussed the scientists watching the Trinity nuclear test.
+A prophet told of a new oracle that had answered in an instant a question he’d been wrestling with. He’d leant back in his chair and felt quite useless. That day he also spoke of the scientists who witnessed the first atomic test.
 
-By the time the story reached me, poor Sam had practically been knocked unconscious by a nuclear blast at the GPT‑5 launch.
+By the third town the prophet had seen the oracle detonate an atomic bomb and passed out in his chair.
 
-I can relate to the original chair incident. I did exactly that at my first coding interview, just reading the question.
+Years later archaeologists recovered the chair.
 
-The AI hadn’t even seen it yet.
+None of the three towns’ historians had thought to write down the question.
 
-### 2025:2 · Permission to rewrite everything
+### 2025:2 · By whose authority
 
-Ubuntu 25.10 made sudo-rs its default implementation of sudo.
+The Order of Oxidation vowed to rewrite all things in Rust. The greatest resistance was expected from the administrators, whose permission was required to change anything on their machines.
 
-A clever opening move. I’d always assumed the main obstacle to rewriting everything in Rust would be system administrators who didn’t want you touching their machines.
+So the brethren began with `sudo`.
 
-Now the first thing many of them will do to switch back is ask the Rust implementation for permission.
+An administrator wishing to put the old one back must now ask the new one for permission.
 
-### 2025:3 · Conservation of work
+### 2025:3 · The conservation of prayer
 
-Researchers at BetterUp and Stanford studied workslop. That’s when a colleague sends you something so polished and so devoid of useful information that you end up doing the work yourself.
+A farmer who could not write asked the village AI to make a proper prayer of “Lord, send me a donkey.” It produced six moving pages, complete with the donkey’s ancestry.
 
-Yesterday a colleague sent me six pages of AI-generated requirements. I have AI too. I asked it for a one-sentence summary.
+Tens of thousands of such prayers reached Heaven daily. The priests trained a second AI to extract the essential request for God.
 
-“Clarify with the requester what they actually want built.”
+The Lord took up the summary and read, “Lord, send me a donkey.”
 
-I asked my colleague. He pasted my question back into his chat.
-
-We sit next to each other. Two AIs are using us to ask each other what we want.
+Both priesthoods report saving two hours a day.
 
 ---
 
